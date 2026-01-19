@@ -329,6 +329,29 @@ function HomePage() {
         </div>
       </section>
 
+      {/* About Game Section */}
+      <section className="py-12 bg-tower-dark-900/30">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="stats-card p-6">
+            <h2 className="text-2xl font-bold text-tower-dark-100 mb-4 flex items-center gap-3">
+              <Building2 className="w-6 h-6 text-tower-gold-400" />
+              What is Towers?
+            </h2>
+            <div className="space-y-4 text-tower-dark-300">
+              <p>Towers is Turbo Games' vertical climbing instant win game that reimagines the Minesweeper concept as an ascending tower challenge. Released in 2021, the game presents players with a multi-floor building where each level contains safe and dangerous tiles. Choose wisely to climb higher; hit a trap tile and you fall.</p>
+              <p>The climbing mechanic offers granular control over risk and reward. Four difficulty modes (Easy, Medium, Hard, Expert) determine how many safe tiles appear on each floor - from 3 out of 4 in Easy mode down to just 1 out of 3 in Expert. Each floor successfully climbed multiplies your bet, with higher difficulties offering steeper multipliers to compensate for greater danger.</p>
+              <p>Turbo Games engineered Towers with a 97% RTP across all difficulty levels, making it mathematically fair regardless of which mode you choose. The tower visualizer above demonstrates the climbing mechanics, though remember it uses simulated random outcomes for demonstration purposes only. Real gameplay connects to provably fair servers.</p>
+              <p>Unlike crash games where timing matters, Towers requires only tile selection decisions. However, each tile is randomly assigned as safe or dangerous when the round begins - no pattern recognition or strategy can identify which tiles are safe. The house edge applies equally to all floors and difficulties. Climb responsibly.</p>
+            </div>
+            <div className="mt-6 pt-6 border-t border-tower-dark-700 flex flex-wrap gap-2">
+              <span className="px-3 py-1 bg-tower-dark-700 rounded-full text-xs text-tower-dark-400">RTP: 97%</span>
+              <span className="px-3 py-1 bg-tower-dark-700 rounded-full text-xs text-tower-dark-400">Provider: Turbo Games</span>
+              <span className="px-3 py-1 bg-tower-dark-700 rounded-full text-xs text-tower-dark-400">Max: 5,000x</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
       {/* How It Works Section */}
       <section id="how-it-works" className="py-16 bg-tower-dark-900/50">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
